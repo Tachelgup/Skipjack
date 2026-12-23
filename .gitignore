@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+*.sjk
+*_restored.*
+.DS_Store
